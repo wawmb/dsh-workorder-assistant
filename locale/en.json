@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workorder Assistant",
+    "description": "Workorder Assistant in the left sidebar: send a screenshot with voucher numbers to extract multiple rows and query workorders and ATE test-attribute candidates. Full details, keyword filtering, candidate selection, and import confirmation happen in the panel with no automatic import; login settings are stored in plaintext in the plugin's config.ini."
+  }
+}

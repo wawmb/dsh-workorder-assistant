@@ -1,0 +1,4 @@
+- insert:
+    - id: workorder-import
+      name: 'dsh-workorder-assistant'
+      config: {}

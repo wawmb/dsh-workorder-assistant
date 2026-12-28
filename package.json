@@ -1,0 +1,42 @@
+{
+  "name": "dsh-workorder-assistant",
+  "version": "1.0.0",
+  "description": "左侧栏「工单助手」：从图片识别多行传票号并查询整机工单与 ATE 产测属性候选，完整信息、筛选与导入确认均在页面内完成，不自动导入；登录信息明文保存在插件目录的 config.ini。",
+  "homepage": "https://github.com/wawmb/dsh-workorder-assistant#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wawmb/dsh-workorder-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wawmb/dsh-workorder-assistant/issues"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-layout"]
+    }
+  }
+}
